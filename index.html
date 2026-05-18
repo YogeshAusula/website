@@ -9,13 +9,30 @@
             font-family: Arial;
         }
 
-
+        header{
+            background:black;
+            color:white;
+            padding:15px;
+            text-align:center;
+        }
 
         .container{
             display:flex;
         }
 
- 
+        .sidebar{
+            width:200px;
+            background:#f2f2f2;
+            height:100vh;
+            padding:20px;
+        }
+
+        .sidebar a{
+            display:block;
+            margin-bottom:10px;
+            text-decoration:none;
+            color:black;
+        }
 
         .content{
             padding:20px;
@@ -30,12 +47,16 @@
 <body>
 
     <header>
-        <h1>My Gshock Store</h1>
+        <h1>My Store</h1>
     </header>
 
     <div class="container">
 
-
+        <div class="sidebar">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
 
         <div class="content">
 
@@ -43,9 +64,11 @@
 
             <h2 id="product-name">GSHOCK WATCH</h2>
 
+            <p id="description">
+                High quality digital watch with multiple functions.
+            </p>
 
-
-            <h3>Price: ₹5999</h3>
+            <h3>Price: ₹2999</h3>
 
         </div>
 
